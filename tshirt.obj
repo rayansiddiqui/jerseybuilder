@@ -1,0 +1,75 @@
+# Simple T-shirt OBJ file
+# Created by Grok 3 for a plain T-shirt model
+# Units in meters, centered at origin
+
+# Vertices (v x y z)
+# Body vertices (front face)
+v -0.5 0.5 0.1   # Top-left front
+v 0.5 0.5 0.1    # Top-right front
+v -0.5 -0.5 0.1  # Bottom-left front
+v 0.5 -0.5 0.1   # Bottom-right front
+# Body vertices (back face)
+v -0.5 0.5 -0.1  # Top-left back
+v 0.5 0.5 -0.1   # Top-right back
+v -0.5 -0.5 -0.1 # Bottom-left back
+v 0.5 -0.5 -0.1  # Bottom-right back
+# Left sleeve vertices (front)
+v -0.8 0.5 0.1   # Left sleeve outer front
+v -0.5 0.2 0.1   # Left sleeve bottom front
+# Left sleeve vertices (back)
+v -0.8 0.5 -0.1  # Left sleeve outer back
+v -0.5 0.2 -0.1  # Left sleeve bottom back
+# Right sleeve vertices (front)
+v 0.8 0.5 0.1    # Right sleeve outer front
+v 0.5 0.2 0.1    # Right sleeve bottom front
+# Right sleeve vertices (back)
+v 0.8 0.5 -0.1   # Right sleeve outer back
+v 0.5 0.2 -0.1   # Right sleeve bottom back
+
+# Texture coordinates (vt u v) - Simple UV mapping
+vt 0.0 1.0
+vt 1.0 1.0
+vt 0.0 0.0
+vt 1.0 0.0
+vt 0.0 0.5
+vt 1.0 0.5
+
+# Normals (vn x y z)
+vn 0.0 0.0 1.0   # Front normal
+vn 0.0 0.0 -1.0  # Back normal
+vn -1.0 0.0 0.0  # Left normal
+vn 1.0 0.0 0.0   # Right normal
+vn 0.0 1.0 0.0   # Top normal
+vn 0.0 -1.0 0.0  # Bottom normal
+
+# Faces (f v1/vt1/vn1 v2/vt2/vn2 v3/vt3/vn3 ...)
+# Body front face
+f 1/1/1 2/2/1 4/4/1
+f 1/1/1 4/4/1 3/3/1
+# Body back face
+f 5/1/2 6/2/2 8/4/2
+f 5/1/2 8/4/2 7/3/2
+# Body sides
+f 1/1/5 5/1/5 7/3/5
+f 1/1/5 7/3/5 3/3/5
+f 2/2/4 6/2/4 8/4/4
+f 2/2/4 8/4/4 4/4/4
+# Body top
+f 1/1/5 2/2/5 6/2/5
+f 1/1/5 6/2/5 5/1/5
+# Body bottom
+f 3/3/6 4/4/6 8/4/6
+f 3/3/6 8/4/6 7/3/6
+# Left sleeve front
+f 1/1/1 9/5/1 10/6/1
+# Left sleeve back
+f 5/1/2 11/5/2 12/6/2
+# Left sleeve sides
+f 1/1/3 9/5/3 11/5/3
+f 9/5/3 11/5/3 12/6/3
+f 1/1/3 10/6/3 12/6/3
+f 1/1/3 12/6/3 11/5/3
+# Right sleeve front
+f 2/2/1 13/5/1 14/6/1
+# Right sleeve back
+f 6/2/2

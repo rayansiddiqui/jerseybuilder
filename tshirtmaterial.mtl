@@ -1,0 +1,18 @@
+# MTL file for plain T-shirt
+# Created by Grok 3 for a simple T-shirt material
+
+newmtl TShirtMaterial
+# Diffuse color (base color, light gray for a neutral fabric)
+Kd 0.8 0.8 0.8
+# Ambient color (slightly darker to simulate ambient occlusion)
+Ka 0.4 0.4 0.4
+# Specular color (low for fabric-like appearance)
+Ks 0.2 0.2 0.2
+# Shininess (low value for non-glossy fabric)
+Ns 10.0
+# Illumination model (2 = diffuse + specular)
+illum 2
+# Optional: Transparency (1.0 = fully opaque)
+d 1.0
+# Optional: Texture map (commented out, can be added later)
+# map_Kd tshirt_texture.jpg
